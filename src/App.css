@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; scroll-behavior: smooth;}
+body { background-color: #0f172a; color: #f8fafc; line-height: 1.6; }
+
+/* Navegação */
+header { display: flex; justify-content: center; padding: 2rem; background-color: #0f172a; }
+.menu-flex { display: flex; gap: 2rem; list-style: none; }
+.menu-flex a { color: #f8fafc; text-decoration: none; font-size: 0.9rem; font-weight: 600; text-transform: uppercase; transition: 0.3s;}
+.menu-flex a:hover { color: #38bdf8; }
+
+section { padding: 4rem 2rem; max-width: 1000px; margin: 0 auto; }
+
+/* Títulos das Seções (com a barrinha azul embaixo) */
+.section-title { text-align: center; margin-bottom: 3rem; font-size: 2rem; }
+.section-title::after { content: ''; display: block; width: 60px; height: 4px; background-color: #38bdf8; margin: 10px auto 0; border-radius: 2px; }
+
+/* Sobre Mim */
+.intro-section { padding-top: 2rem; }
+.intro-text { text-align: left; }
+.saudacao { color: #f8fafc; font-size: 1.1rem; margin-bottom: 0.5rem; }
+h1 { font-size: 3rem; margin-bottom: 0.5rem; }
+.subtitle { color: #94a3b8; font-weight: 400; font-size: 1.2rem; margin-bottom: 2rem; }
+.descricao { color: #cbd5e1; font-size: 1rem; line-height: 1.8; max-width: 900px; }
+
+/* Projetos */
+.grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+.card-projeto { background: #1e293b; padding: 2rem; border-radius: 8px; border: 1px solid #334155; display: flex; flex-direction: column; }
+.card-projeto h3 { margin-bottom: 1rem; font-size: 1.2rem; }
+.card-projeto p { color: #cbd5e1; font-size: 0.9rem; flex-grow: 1; margin-bottom: 2rem; }
+.links-projeto { display: flex; gap: 1rem; }
+.links-projeto a { flex: 1; text-align: center; padding: 0.6rem; border: 1px solid #334155; color: #38bdf8; text-decoration: none; border-radius: 4px; font-size: 0.85rem; transition: 0.3s; }
+.links-projeto a:hover { border-color: #38bdf8; }
+
+/* Contato */
+.form-contato { background: #1e293b; padding: 2.5rem; border-radius: 8px; max-width: 600px; margin: 0 auto; }
+.form-group { display: flex; flex-direction: column; margin-bottom: 1.5rem; }
+.form-group label { color: #cbd5e1; margin-bottom: 0.5rem; font-size: 0.9rem; }
+.form-group input, .form-group textarea { padding: 1rem; background: #0f172a; border: none; color: white; border-radius: 4px; }
+.btn-enviar { background: #38bdf8; color: #0f172a; padding: 1rem; border: none; border-radius: 4px; font-weight: 600; cursor: pointer; transition: 0.3s; width: 100%; }
+.btn-enviar:hover { background: #0ea5e9; }
